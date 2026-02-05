@@ -1,0 +1,9 @@
+{
+  "name": "DvergrDiplomacy",
+  "version_number": "0.2.0",
+  "website_url": "https://discord.gg/DvErue4TDM",
+  "description": "You can accidentally hit a Dvergr once, don’t push your luck twice.",
+  "dependencies": [
+    "denikson-BepInExPack_Valheim-5.4.2202"
+  ]
+}
